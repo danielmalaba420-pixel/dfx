@@ -49,7 +49,11 @@ jobs:
         run: |
           lipo -info build/DFX_artefacts/Release/AU/DFX.component/Contents/MacOS/DFX
           packaging/mac/build_pkg.sh "$VERSION" build/DFX_artefacts/Release dist Banque 2>&1 | tee pkg.log
-          exit ${PIPESTATUS[0]}
+          R=${PIPESTATUS[0]}
+          # plugins seuls (signes ad hoc) pour une installation directe dans ~/Library/Audio/Plug-Ins
+          for b in build/DFX_artefacts/Release/AU/DFX.component build/DFX_artefacts/Release/VST3/DFX.vst3; do codesign --force --deep --sign - "$b"; done
+          tar -czf dist/DFX-plugins-mac.tar.gz -C build/DFX_artefacts/Release/AU DFX.component -C ../VST3 DFX.vst3
+          exit $R
       - name: Test the installer on this Mac
         run: |
           sudo installer -pkg "dist/DFX-$VERSION-Mac.pkg" -target /
@@ -78,8 +82,7 @@ jobs:
           path: |
             dist/DFX-${{ env.VERSION }}-Mac.pkg
             dist/*.png
-            build/DFX_artefacts/Release/AU/DFX.component
-            build/DFX_artefacts/Release/VST3/DFX.vst3
+            dist/*.tar.gz
 
   builds:
     name: Publier l'installateur (branche builds)
@@ -94,7 +97,7 @@ jobs:
       - name: Push to builds branch
         run: |
           mkdir out
-          find dist -type f \( -name '*.pkg' -o -name '*.png' \) -exec cp {} out/ \;
+          find dist -type f \( -name '*.pkg' -o -name '*.png' -o -name '*.tar.gz' \) -exec cp {} out/ \;
           cd out
           for f in *.pkg; do
             [ -f "$f" ] || continue
