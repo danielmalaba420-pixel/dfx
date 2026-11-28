@@ -1,0 +1,1459 @@
+{
+ "version": 1,
+ "ref_bpm": 120.0,
+ "sample_rate": 48000,
+ "max_stretch": 2.0,
+ "min_stretch": 0.5,
+ "claps": [
+  "claps/clap_01.wav",
+  "claps/clap_02.wav",
+  "claps/clap_03.wav",
+  "claps/clap_04.wav",
+  "claps/clap_05.wav",
+  "claps/clap_06.wav",
+  "claps/clap_07.wav",
+  "claps/clap_08.wav"
+ ],
+ "items": [
+  {
+   "category": "MONTEES",
+   "name": "Aigle",
+   "file": "01 MONTEES/Montees 01 - Aigle.wav",
+   "duration": 8.5773,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 4.0,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "MONTEES",
+   "name": "Arrivee",
+   "file": "01 MONTEES/Montees 02 - Arrivee.wav",
+   "duration": 4.5351,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 4.4483,
+   "natural_bars": 2.224
+  },
+  {
+   "category": "MONTEES",
+   "name": "Lev",
+   "file": "01 MONTEES/Montees 03 - Lev.wav",
+   "duration": 5.0845,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 3.0022,
+   "natural_bars": 1.501
+  },
+  {
+   "category": "MONTEES",
+   "name": "Riser",
+   "file": "01 MONTEES/Montees 04 - Riser.wav",
+   "duration": 7.3318,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 4.3664,
+   "natural_bars": 2.183
+  },
+  {
+   "category": "MONTEES",
+   "name": "Bruit Blanc",
+   "file": "01 MONTEES/Montees 05 - Bruit Blanc.wav",
+   "duration": 7.3204,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 7.2748,
+   "natural_bars": 3.637
+  },
+  {
+   "category": "MONTEES",
+   "name": "Synth Riser",
+   "file": "01 MONTEES/Montees 06 - Synth Riser.wav",
+   "duration": 6.3943,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 3.0213,
+   "natural_bars": 1.511
+  },
+  {
+   "category": "MONTEES",
+   "name": "Luger",
+   "file": "01 MONTEES/Montees 07 - Luger.wav",
+   "duration": 4.8,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 4.5464,
+   "natural_bars": 2.273
+  },
+  {
+   "category": "MONTEES",
+   "name": "Puttin On",
+   "file": "01 MONTEES/Montees 08 - Puttin On.wav",
+   "duration": 8.878,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 3.2292,
+   "natural_bars": 1.615
+  },
+  {
+   "category": "MONTEES",
+   "name": "Souffle Haut",
+   "file": "01 MONTEES/Montees 09 - Souffle Haut.wav",
+   "duration": 3.0665,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 3.039,
+   "natural_bars": 1.52
+  },
+  {
+   "category": "MONTEES",
+   "name": "Pan",
+   "file": "01 MONTEES/Montees 10 - Pan.wav",
+   "duration": 1.8585,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.8367,
+   "natural_bars": 0.918
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Bruit Blanc Bas",
+   "file": "02 DESCENTES/Descentes 01 - Bruit Blanc Bas.wav",
+   "duration": 7.7972,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0,
+   "natural_bars": 3.899
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Downlifter",
+   "file": "02 DESCENTES/Descentes 02 - Downlifter.wav",
+   "duration": 7.6191,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0,
+   "natural_bars": 3.81
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Bombe de Verre",
+   "file": "02 DESCENTES/Descentes 03 - Bombe de Verre.wav",
+   "duration": 7.6191,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0,
+   "natural_bars": 3.81
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Drill Chute",
+   "file": "02 DESCENTES/Descentes 04 - Drill Chute.wav",
+   "duration": 9.107,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0042,
+   "natural_bars": 4.551
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Drill Chute 2",
+   "file": "02 DESCENTES/Descentes 05 - Drill Chute 2.wav",
+   "duration": 7.3846,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0009,
+   "natural_bars": 3.692
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Effondrement",
+   "file": "02 DESCENTES/Descentes 06 - Effondrement.wav",
+   "duration": 4.3132,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0203,
+   "natural_bars": 2.146
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Vers le Bas",
+   "file": "02 DESCENTES/Descentes 07 - Vers le Bas.wav",
+   "duration": 1.7188,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0,
+   "natural_bars": 0.859
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Chute 150",
+   "file": "02 DESCENTES/Descentes 08 - Chute 150.wav",
+   "duration": 4.7057,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0,
+   "natural_bars": 2.353
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Downfall",
+   "file": "02 DESCENTES/Descentes 09 - Downfall.wav",
+   "duration": 10.7451,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0112,
+   "natural_bars": 5.367
+  },
+  {
+   "category": "DESCENTES",
+   "name": "Glissade",
+   "file": "02 DESCENTES/Descentes 10 - Glissade.wav",
+   "duration": 4.7778,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0,
+   "natural_bars": 2.389
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Impact",
+   "file": "03 IMPACTS/Impacts 01 - Impact.wav",
+   "duration": 10.5927,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0013,
+   "natural_bars": 5.296
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Crash",
+   "file": "03 IMPACTS/Impacts 02 - Crash.wav",
+   "duration": 6.0118,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 3.006
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Efficace",
+   "file": "03 IMPACTS/Impacts 03 - Efficace.wav",
+   "duration": 9.6004,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.4497,
+   "natural_bars": 4.8
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Blast",
+   "file": "03 IMPACTS/Impacts 04 - Blast.wav",
+   "duration": 2.4644,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 1.232
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Stomp Geant",
+   "file": "03 IMPACTS/Impacts 05 - Stomp Geant.wav",
+   "duration": 7.2707,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 3.635
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Bande Annonce",
+   "file": "03 IMPACTS/Impacts 06 - Bande Annonce.wav",
+   "duration": 5.0903,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.1166,
+   "natural_bars": 2.545
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Lointain",
+   "file": "03 IMPACTS/Impacts 07 - Lointain.wav",
+   "duration": 6.2263,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.3939,
+   "natural_bars": 3.113
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Smack",
+   "file": "03 IMPACTS/Impacts 08 - Smack.wav",
+   "duration": 1.7812,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 0.891
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Scratch Crash",
+   "file": "03 IMPACTS/Impacts 09 - Scratch Crash.wav",
+   "duration": 3.442,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 1.721
+  },
+  {
+   "category": "IMPACTS",
+   "name": "Crash Large",
+   "file": "03 IMPACTS/Impacts 10 - Crash Large.wav",
+   "duration": 10.8106,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0115,
+   "natural_bars": 5.405
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Bass Roll",
+   "file": "04 SUB DROPS/Sub Drops 01 - Bass Roll.wav",
+   "duration": 1.3961,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0201,
+   "natural_bars": 0.698
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Sub Drop",
+   "file": "04 SUB DROPS/Sub Drops 02 - Sub Drop.wav",
+   "duration": 1.9048,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 0.952
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Drill Sub",
+   "file": "04 SUB DROPS/Sub Drops 03 - Drill Sub.wav",
+   "duration": 6.6895,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0519,
+   "natural_bars": 3.345
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Sub 150",
+   "file": "04 SUB DROPS/Sub Drops 04 - Sub 150.wav",
+   "duration": 6.2721,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0356,
+   "natural_bars": 3.136
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Sub Court",
+   "file": "04 SUB DROPS/Sub Drops 05 - Sub Court.wav",
+   "duration": 3.1502,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 1.575
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Sub Sale",
+   "file": "04 SUB DROPS/Sub Drops 06 - Sub Sale.wav",
+   "duration": 4.7337,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0018,
+   "natural_bars": 2.367
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Bass Drop",
+   "file": "04 SUB DROPS/Sub Drops 07 - Bass Drop.wav",
+   "duration": 1.9875,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0001,
+   "natural_bars": 0.994
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Kick Drop",
+   "file": "04 SUB DROPS/Sub Drops 08 - Kick Drop.wav",
+   "duration": 7.8678,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 3.934
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Sub Profond",
+   "file": "04 SUB DROPS/Sub Drops 09 - Sub Profond.wav",
+   "duration": 9.734,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0078,
+   "natural_bars": 4.867
+  },
+  {
+   "category": "SUB DROPS",
+   "name": "Sub Impact",
+   "file": "04 SUB DROPS/Sub Drops 10 - Sub Impact.wav",
+   "duration": 8.7398,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0907,
+   "natural_bars": 4.37
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Swish Long",
+   "file": "05 WHOOSH/Whoosh 01 - Swish Long.wav",
+   "duration": 7.6226,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 1.733,
+   "natural_bars": 3.811
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Fiou",
+   "file": "05 WHOOSH/Whoosh 02 - Fiou.wav",
+   "duration": 0.3426,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.3227,
+   "natural_bars": 0.171
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Swish",
+   "file": "05 WHOOSH/Whoosh 03 - Swish.wav",
+   "duration": 2.2608,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.1773,
+   "natural_bars": 1.13
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Transition",
+   "file": "05 WHOOSH/Whoosh 04 - Transition.wav",
+   "duration": 2.9466,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.8579,
+   "natural_bars": 1.473
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Wan",
+   "file": "05 WHOOSH/Whoosh 05 - Wan.wav",
+   "duration": 1.5793,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.5063,
+   "natural_bars": 0.79
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Passage",
+   "file": "05 WHOOSH/Whoosh 06 - Passage.wav",
+   "duration": 1.2966,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.0873,
+   "natural_bars": 0.648
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Verre",
+   "file": "05 WHOOSH/Whoosh 07 - Verre.wav",
+   "duration": 4.1739,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 2.2123,
+   "natural_bars": 2.087
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Air",
+   "file": "05 WHOOSH/Whoosh 08 - Air.wav",
+   "duration": 1.4239,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.4736,
+   "natural_bars": 0.712
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Epee",
+   "file": "05 WHOOSH/Whoosh 09 - Epee.wav",
+   "duration": 0.8082,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.2507,
+   "natural_bars": 0.404
+  },
+  {
+   "category": "WHOOSH",
+   "name": "Voiture",
+   "file": "05 WHOOSH/Whoosh 10 - Voiture.wav",
+   "duration": 2.4781,
+   "type": "frappe",
+   "stretch": "peak",
+   "impact": 0.8658,
+   "natural_bars": 1.239
+  },
+  {
+   "category": "REVERSE",
+   "name": "Swish Inverse",
+   "file": "06 REVERSE/Reverse 01 - Swish Inverse.wav",
+   "duration": 3.7062,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 3.6777,
+   "natural_bars": 1.839
+  },
+  {
+   "category": "REVERSE",
+   "name": "Turn Up",
+   "file": "06 REVERSE/Reverse 02 - Turn Up.wav",
+   "duration": 4.3137,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 0.4831,
+   "natural_bars": 0.242
+  },
+  {
+   "category": "REVERSE",
+   "name": "Approche",
+   "file": "06 REVERSE/Reverse 03 - Approche.wav",
+   "duration": 1.6349,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.6077,
+   "natural_bars": 0.804
+  },
+  {
+   "category": "REVERSE",
+   "name": "Chasse",
+   "file": "06 REVERSE/Reverse 04 - Chasse.wav",
+   "duration": 1.9739,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.9538,
+   "natural_bars": 0.977
+  },
+  {
+   "category": "REVERSE",
+   "name": "Chasseur",
+   "file": "06 REVERSE/Reverse 05 - Chasseur.wav",
+   "duration": 4.9829,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 0.7222,
+   "natural_bars": 0.361
+  },
+  {
+   "category": "REVERSE",
+   "name": "Frole",
+   "file": "06 REVERSE/Reverse 06 - Frole.wav",
+   "duration": 1.2155,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.1908,
+   "natural_bars": 0.595
+  },
+  {
+   "category": "REVERSE",
+   "name": "Proximite",
+   "file": "06 REVERSE/Reverse 07 - Proximite.wav",
+   "duration": 1.8361,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.7993,
+   "natural_bars": 0.9
+  },
+  {
+   "category": "REVERSE",
+   "name": "Lame",
+   "file": "06 REVERSE/Reverse 08 - Lame.wav",
+   "duration": 1.3306,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.3202,
+   "natural_bars": 0.66
+  },
+  {
+   "category": "REVERSE",
+   "name": "Bruit Blanc Inverse",
+   "file": "06 REVERSE/Reverse 09 - Bruit Blanc Inverse.wav",
+   "duration": 3.145,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 2.241,
+   "natural_bars": 1.121
+  },
+  {
+   "category": "REVERSE",
+   "name": "Tonnerre Inverse",
+   "file": "06 REVERSE/Reverse 10 - Tonnerre Inverse.wav",
+   "duration": 3.0,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 0.4364,
+   "natural_bars": 0.218
+  },
+  {
+   "category": "SWELLS",
+   "name": "Gonfle 145",
+   "file": "07 SWELLS/Swells 01 - Gonfle 145.wav",
+   "duration": 5.8974,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 3.0605,
+   "natural_bars": 1.53
+  },
+  {
+   "category": "SWELLS",
+   "name": "Drill Swell",
+   "file": "07 SWELLS/Swells 02 - Drill Swell.wav",
+   "duration": 7.3824,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 5.3859,
+   "natural_bars": 2.693
+  },
+  {
+   "category": "SWELLS",
+   "name": "Vague",
+   "file": "07 SWELLS/Swells 03 - Vague.wav",
+   "duration": 3.4286,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.8238,
+   "natural_bars": 0.912
+  },
+  {
+   "category": "SWELLS",
+   "name": "Profondeur",
+   "file": "07 SWELLS/Swells 04 - Profondeur.wav",
+   "duration": 8.761,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 2.5009,
+   "natural_bars": 1.25
+  },
+  {
+   "category": "SWELLS",
+   "name": "Ondulation",
+   "file": "07 SWELLS/Swells 05 - Ondulation.wav",
+   "duration": 2.7467,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.0865,
+   "natural_bars": 0.543
+  },
+  {
+   "category": "SWELLS",
+   "name": "Eclat",
+   "file": "07 SWELLS/Swells 06 - Eclat.wav",
+   "duration": 6.231,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.7338,
+   "natural_bars": 0.867
+  },
+  {
+   "category": "SWELLS",
+   "name": "Souffle Bas",
+   "file": "07 SWELLS/Swells 07 - Souffle Bas.wav",
+   "duration": 3.0648,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 2.1348,
+   "natural_bars": 1.067
+  },
+  {
+   "category": "SWELLS",
+   "name": "Brume",
+   "file": "07 SWELLS/Swells 08 - Brume.wav",
+   "duration": 6.3147,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.7732,
+   "natural_bars": 0.887
+  },
+  {
+   "category": "SWELLS",
+   "name": "Masse",
+   "file": "07 SWELLS/Swells 09 - Masse.wav",
+   "duration": 11.2491,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 7.9834,
+   "natural_bars": 3.992
+  },
+  {
+   "category": "SWELLS",
+   "name": "Halo",
+   "file": "07 SWELLS/Swells 10 - Halo.wav",
+   "duration": 4.9916,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 3.147,
+   "natural_bars": 1.574
+  },
+  {
+   "category": "STOPS",
+   "name": "Hard Stop",
+   "file": "08 STOPS/Stops 01 - Hard Stop.wav",
+   "duration": 0.4423,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0004,
+   "natural_bars": 0.221
+  },
+  {
+   "category": "STOPS",
+   "name": "Scratch",
+   "file": "08 STOPS/Stops 02 - Scratch.wav",
+   "duration": 1.4061,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0149,
+   "natural_bars": 0.703
+  },
+  {
+   "category": "STOPS",
+   "name": "Bande",
+   "file": "08 STOPS/Stops 03 - Bande.wav",
+   "duration": 1.7732,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 0.887
+  },
+  {
+   "category": "STOPS",
+   "name": "Coupure Courant",
+   "file": "08 STOPS/Stops 04 - Coupure Courant.wav",
+   "duration": 2.0,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.009,
+   "natural_bars": 1.0
+  },
+  {
+   "category": "STOPS",
+   "name": "Platine",
+   "file": "08 STOPS/Stops 05 - Platine.wav",
+   "duration": 1.48,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 0.74
+  },
+  {
+   "category": "STOPS",
+   "name": "Aiguille",
+   "file": "08 STOPS/Stops 06 - Aiguille.wav",
+   "duration": 0.9564,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0154,
+   "natural_bars": 0.478
+  },
+  {
+   "category": "STOPS",
+   "name": "Turbine",
+   "file": "08 STOPS/Stops 07 - Turbine.wav",
+   "duration": 2.0,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0216,
+   "natural_bars": 1.0
+  },
+  {
+   "category": "STOPS",
+   "name": "Gel Numerique",
+   "file": "08 STOPS/Stops 08 - Gel Numerique.wav",
+   "duration": 1.4775,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0275,
+   "natural_bars": 0.739
+  },
+  {
+   "category": "STOPS",
+   "name": "Freinage",
+   "file": "08 STOPS/Stops 09 - Freinage.wav",
+   "duration": 1.3461,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0768,
+   "natural_bars": 0.673
+  },
+  {
+   "category": "STOPS",
+   "name": "Moto",
+   "file": "08 STOPS/Stops 10 - Moto.wav",
+   "duration": 2.0,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 1.0
+  },
+  {
+   "category": "GLITCH",
+   "name": "Alarme",
+   "file": "09 GLITCH/Glitch 01 - Alarme.wav",
+   "duration": 2.6166,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 1.308
+  },
+  {
+   "category": "GLITCH",
+   "name": "Sirene",
+   "file": "09 GLITCH/Glitch 02 - Sirene.wav",
+   "duration": 2.1798,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0015,
+   "natural_bars": 1.09
+  },
+  {
+   "category": "GLITCH",
+   "name": "Signes Vitaux",
+   "file": "09 GLITCH/Glitch 03 - Signes Vitaux.wav",
+   "duration": 12.8,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 6.4
+  },
+  {
+   "category": "GLITCH",
+   "name": "Claquement",
+   "file": "09 GLITCH/Glitch 04 - Claquement.wav",
+   "duration": 4.5624,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 2.281
+  },
+  {
+   "category": "GLITCH",
+   "name": "Tir",
+   "file": "09 GLITCH/Glitch 05 - Tir.wav",
+   "duration": 2.6389,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0008,
+   "natural_bars": 1.319
+  },
+  {
+   "category": "GLITCH",
+   "name": "Tranche",
+   "file": "09 GLITCH/Glitch 06 - Tranche.wav",
+   "duration": 1.2137,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.3652,
+   "natural_bars": 0.607
+  },
+  {
+   "category": "GLITCH",
+   "name": "Zap",
+   "file": "09 GLITCH/Glitch 07 - Zap.wav",
+   "duration": 0.2,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 0.1
+  },
+  {
+   "category": "GLITCH",
+   "name": "Freq Shift",
+   "file": "09 GLITCH/Glitch 08 - Freq Shift.wav",
+   "duration": 4.0,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0052,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "GLITCH",
+   "name": "Numerique",
+   "file": "09 GLITCH/Glitch 09 - Numerique.wav",
+   "duration": 1.9142,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0249,
+   "natural_bars": 0.957
+  },
+  {
+   "category": "GLITCH",
+   "name": "Radio",
+   "file": "09 GLITCH/Glitch 10 - Radio.wav",
+   "duration": 2.4751,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0015,
+   "natural_bars": 1.238
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Stade",
+   "file": "10 TEXTURES/Textures 01 - Stade.wav",
+   "duration": 9.5656,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0005,
+   "natural_bars": 4.783
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Eglise",
+   "file": "10 TEXTURES/Textures 02 - Eglise.wav",
+   "duration": 3.7412,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0003,
+   "natural_bars": 1.871
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Cobra",
+   "file": "10 TEXTURES/Textures 03 - Cobra.wav",
+   "duration": 5.95,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0,
+   "natural_bars": 2.975
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Vinyle Chaud",
+   "file": "10 TEXTURES/Textures 04 - Vinyle Chaud.wav",
+   "duration": 9.7894,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.021,
+   "natural_bars": 4.895
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Carillon RnB",
+   "file": "10 TEXTURES/Textures 05 - Carillon RnB.wav",
+   "duration": 7.5642,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0007,
+   "natural_bars": 3.782
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Pluie sur Tole",
+   "file": "10 TEXTURES/Textures 06 - Pluie sur Tole.wav",
+   "duration": 8.0,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0379,
+   "natural_bars": 4.0
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Nuit Africaine",
+   "file": "10 TEXTURES/Textures 07 - Nuit Africaine.wav",
+   "duration": 8.0,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0,
+   "natural_bars": 4.0
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Vinyle",
+   "file": "10 TEXTURES/Textures 08 - Vinyle.wav",
+   "duration": 7.9829,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0772,
+   "natural_bars": 3.991
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Sous l Eau",
+   "file": "10 TEXTURES/Textures 09 - Sous l Eau.wav",
+   "duration": 7.7119,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.3075,
+   "natural_bars": 3.856
+  },
+  {
+   "category": "TEXTURES",
+   "name": "Vent Canyon",
+   "file": "10 TEXTURES/Textures 10 - Vent Canyon.wav",
+   "duration": 8.0,
+   "type": "ambiance",
+   "stretch": "loop",
+   "impact": 0.0445,
+   "natural_bars": 4.0
+  },
+  {
+   "category": "VOIX",
+   "name": "Ole",
+   "file": "11 VOIX/Voix 01 - Ole.wav",
+   "duration": 1.3349,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0014,
+   "natural_bars": 0.667
+  },
+  {
+   "category": "VOIX",
+   "name": "Oshey",
+   "file": "11 VOIX/Voix 02 - Oshey.wav",
+   "duration": 0.5216,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0105,
+   "natural_bars": 0.261
+  },
+  {
+   "category": "VOIX",
+   "name": "Emajaa",
+   "file": "11 VOIX/Voix 03 - Emajaa.wav",
+   "duration": 1.7143,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0052,
+   "natural_bars": 0.857
+  },
+  {
+   "category": "VOIX",
+   "name": "Amujei",
+   "file": "11 VOIX/Voix 04 - Amujei.wav",
+   "duration": 1.4329,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0091,
+   "natural_bars": 0.716
+  },
+  {
+   "category": "VOIX",
+   "name": "Haaay",
+   "file": "11 VOIX/Voix 05 - Haaay.wav",
+   "duration": 0.6968,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0522,
+   "natural_bars": 0.348
+  },
+  {
+   "category": "VOIX",
+   "name": "Fwego",
+   "file": "11 VOIX/Voix 06 - Fwego.wav",
+   "duration": 1.3243,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0465,
+   "natural_bars": 0.662
+  },
+  {
+   "category": "VOIX",
+   "name": "Uweh",
+   "file": "11 VOIX/Voix 07 - Uweh.wav",
+   "duration": 1.6194,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0214,
+   "natural_bars": 0.81
+  },
+  {
+   "category": "VOIX",
+   "name": "Shabalistica",
+   "file": "11 VOIX/Voix 08 - Shabalistica.wav",
+   "duration": 1.1357,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0319,
+   "natural_bars": 0.568
+  },
+  {
+   "category": "VOIX",
+   "name": "Whistle1",
+   "file": "11 VOIX/Voix 09 - Whistle1.wav",
+   "duration": 0.8167,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0132,
+   "natural_bars": 0.408
+  },
+  {
+   "category": "VOIX",
+   "name": "Ahhh Raise",
+   "file": "11 VOIX/Voix 10 - Ahhh Raise.wav",
+   "duration": 9.8213,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0248,
+   "natural_bars": 4.911
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Transformation",
+   "file": "12 TRANSFORMERS/Transformers 01 - Transformation.wav",
+   "duration": 2.7601,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0491,
+   "natural_bars": 1.38
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Robot Voiture",
+   "file": "12 TRANSFORMERS/Transformers 02 - Robot Voiture.wav",
+   "duration": 2.6862,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.1054,
+   "natural_bars": 1.343
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Glitch Mecanique",
+   "file": "12 TRANSFORMERS/Transformers 03 - Glitch Mecanique.wav",
+   "duration": 2.4789,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0264,
+   "natural_bars": 1.239
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Impact Metal",
+   "file": "12 TRANSFORMERS/Transformers 04 - Impact Metal.wav",
+   "duration": 2.5965,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0206,
+   "natural_bars": 1.298
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Montee Transformation",
+   "file": "12 TRANSFORMERS/Transformers 05 - Montee Transformation.wav",
+   "duration": 3.8543,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 1.7309,
+   "natural_bars": 0.865
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Robot",
+   "file": "12 TRANSFORMERS/Transformers 06 - Descente Robot.wav",
+   "duration": 3.4864,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0,
+   "natural_bars": 1.743
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Extinction",
+   "file": "12 TRANSFORMERS/Transformers 07 - Extinction.wav",
+   "duration": 3.5494,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0409,
+   "natural_bars": 1.775
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Robot S Eteint",
+   "file": "12 TRANSFORMERS/Transformers 08 - Robot S Eteint.wav",
+   "duration": 3.7,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0,
+   "natural_bars": 1.85
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 1 - Transformation",
+   "file": "12 TRANSFORMERS/Transformers 09 - Descente Ralenti 1 - Transformation.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0016,
+   "natural_bars": 1.999
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 2 - Moteur",
+   "file": "12 TRANSFORMERS/Transformers 10 - Descente Ralenti 2 - Moteur.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0013,
+   "natural_bars": 1.999
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 3 - Glitch",
+   "file": "12 TRANSFORMERS/Transformers 11 - Descente Ralenti 3 - Glitch.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0008,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 4 - Metal",
+   "file": "12 TRANSFORMERS/Transformers 12 - Descente Ralenti 4 - Metal.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.002,
+   "natural_bars": 1.999
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 5 - Repli Lourd",
+   "file": "12 TRANSFORMERS/Transformers 13 - Descente Ralenti 5 - Repli Lourd.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0013,
+   "natural_bars": 1.999
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 6 - Repli Rapide",
+   "file": "12 TRANSFORMERS/Transformers 14 - Descente Ralenti 6 - Repli Rapide.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0054,
+   "natural_bars": 1.997
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 7 - Cliquetis",
+   "file": "12 TRANSFORMERS/Transformers 15 - Descente Ralenti 7 - Cliquetis.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0058,
+   "natural_bars": 1.997
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 8 - Engrenages",
+   "file": "12 TRANSFORMERS/Transformers 16 - Descente Ralenti 8 - Engrenages.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0015,
+   "natural_bars": 1.999
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 9 - Double",
+   "file": "12 TRANSFORMERS/Transformers 17 - Descente Ralenti 9 - Double.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0009,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "TRANSFORMERS",
+   "name": "Descente Ralenti 10 - Geant",
+   "file": "12 TRANSFORMERS/Transformers 18 - Descente Ralenti 10 - Geant.wav",
+   "duration": 4.0,
+   "type": "evolue",
+   "stretch": "post",
+   "impact": 0.0019,
+   "natural_bars": 1.999
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Claps 2 et 4 + Foule",
+   "file": "13 ACCLAMATIONS/Acclamations 01 - Claps 2 et 4 + Foule.wav",
+   "duration": 4.0,
+   "pattern": {
+    "hits": [
+     [
+      1,
+      1.0
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    "bed": "beds/louange.wav",
+    "bed_db": -4
+   },
+   "type": "rythme",
+   "stretch": "pattern",
+   "impact": 0.0,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Claps 4 Temps + Foule",
+   "file": "13 ACCLAMATIONS/Acclamations 02 - Claps 4 Temps + Foule.wav",
+   "duration": 4.0,
+   "pattern": {
+    "hits": [
+     [
+      0,
+      0.8
+     ],
+     [
+      1,
+      1.0
+     ],
+     [
+      2,
+      0.8
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    "bed": "beds/louange.wav",
+    "bed_db": -4
+   },
+   "type": "rythme",
+   "stretch": "pattern",
+   "impact": 0.0,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Claps Gospel Shuffle + Foule",
+   "file": "13 ACCLAMATIONS/Acclamations 03 - Claps Gospel Shuffle + Foule.wav",
+   "duration": 4.0,
+   "pattern": {
+    "hits": [
+     [
+      1,
+      1.0
+     ],
+     [
+      1.6667,
+      0.55
+     ],
+     [
+      3,
+      1.0
+     ],
+     [
+      3.6667,
+      0.55
+     ]
+    ],
+    "bed": "beds/louange.wav",
+    "bed_db": -4
+   },
+   "type": "rythme",
+   "stretch": "pattern",
+   "impact": 0.0,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Claps qui Accelerent + Explosion",
+   "file": "13 ACCLAMATIONS/Acclamations 04 - Claps qui Accelerent + Explosion.wav",
+   "duration": 12.0,
+   "type": "evolue",
+   "stretch": "pre",
+   "impact": 8.0,
+   "natural_bars": 4.0
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Explosion de Cris",
+   "file": "13 ACCLAMATIONS/Acclamations 05 - Explosion de Cris.wav",
+   "duration": 4.0,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0134,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Ovation qui Retombe",
+   "file": "13 ACCLAMATIONS/Acclamations 06 - Ovation qui Retombe.wav",
+   "duration": 8.0,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0115,
+   "natural_bars": 4.0
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Stade + Claps",
+   "file": "13 ACCLAMATIONS/Acclamations 07 - Stade + Claps.wav",
+   "duration": 4.0,
+   "pattern": {
+    "hits": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1,
+      1.0
+     ],
+     [
+      2,
+      1.0
+     ],
+     [
+      3,
+      1.0
+     ]
+    ],
+    "bed": "beds/stade.wav",
+    "bed_db": -1
+   },
+   "type": "rythme",
+   "stretch": "pattern",
+   "impact": 0.0,
+   "natural_bars": 2.0
+  },
+  {
+   "category": "ACCLAMATIONS",
+   "name": "Sifflets + Acclamation",
+   "file": "13 ACCLAMATIONS/Acclamations 08 - Sifflets + Acclamation.wav",
+   "duration": 5.0,
+   "type": "frappe",
+   "stretch": "none",
+   "impact": 0.0122,
+   "natural_bars": 2.5
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+# DFX bank v1 : categorie | nom | fichier | type | partie | impact(s) | duree(s) | claps | foule | foule_dB
+CLAP	claps/clap_01.wav
+CLAP	claps/clap_02.wav
+CLAP	claps/clap_03.wav
+CLAP	claps/clap_04.wav
+CLAP	claps/clap_05.wav
+CLAP	claps/clap_06.wav
+CLAP	claps/clap_07.wav
+CLAP	claps/clap_08.wav
+ITEM	MONTEES	Aigle	01 MONTEES/Montees 01 - Aigle.wav	E	pre	4.0000	8.5773			0
+ITEM	MONTEES	Arrivée	01 MONTEES/Montees 02 - Arrivee.wav	E	pre	4.4483	4.5351			0
+ITEM	MONTEES	Lev	01 MONTEES/Montees 03 - Lev.wav	E	pre	3.0022	5.0845			0
+ITEM	MONTEES	Riser	01 MONTEES/Montees 04 - Riser.wav	E	pre	4.3664	7.3318			0
+ITEM	MONTEES	Bruit Blanc	01 MONTEES/Montees 05 - Bruit Blanc.wav	E	pre	7.2748	7.3204			0
+ITEM	MONTEES	Synth Riser	01 MONTEES/Montees 06 - Synth Riser.wav	E	pre	3.0213	6.3943			0
+ITEM	MONTEES	Luger	01 MONTEES/Montees 07 - Luger.wav	E	pre	4.5464	4.8000			0
+ITEM	MONTEES	Puttin On	01 MONTEES/Montees 08 - Puttin On.wav	E	pre	3.2292	8.8780			0
+ITEM	MONTEES	Souffle Haut	01 MONTEES/Montees 09 - Souffle Haut.wav	E	pre	3.0390	3.0665			0
+ITEM	MONTEES	Pan	01 MONTEES/Montees 10 - Pan.wav	E	pre	1.8367	1.8585			0
+ITEM	DESCENTES	Bruit Blanc Bas	02 DESCENTES/Descentes 01 - Bruit Blanc Bas.wav	E	post	0.0000	7.7972			0
+ITEM	DESCENTES	Downlifter	02 DESCENTES/Descentes 02 - Downlifter.wav	E	post	0.0000	7.6191			0
+ITEM	DESCENTES	Bombe de Verre	02 DESCENTES/Descentes 03 - Bombe de Verre.wav	E	post	0.0000	7.6191			0
+ITEM	DESCENTES	Drill Chute	02 DESCENTES/Descentes 04 - Drill Chute.wav	E	post	0.0042	9.1070			0
+ITEM	DESCENTES	Drill Chute 2	02 DESCENTES/Descentes 05 - Drill Chute 2.wav	E	post	0.0009	7.3846			0
+ITEM	DESCENTES	Effondrement	02 DESCENTES/Descentes 06 - Effondrement.wav	E	post	0.0203	4.3132			0
+ITEM	DESCENTES	Vers le Bas	02 DESCENTES/Descentes 07 - Vers le Bas.wav	E	post	0.0000	1.7188			0
+ITEM	DESCENTES	Chute 150	02 DESCENTES/Descentes 08 - Chute 150.wav	E	post	0.0000	4.7057			0
+ITEM	DESCENTES	Downfall	02 DESCENTES/Descentes 09 - Downfall.wav	E	post	0.0112	10.7451			0
+ITEM	DESCENTES	Glissade	02 DESCENTES/Descentes 10 - Glissade.wav	E	post	0.0000	4.7778			0
+ITEM	IMPACTS	Impact	03 IMPACTS/Impacts 01 - Impact.wav	F	none	0.0013	10.5927			0
+ITEM	IMPACTS	Crash	03 IMPACTS/Impacts 02 - Crash.wav	F	none	0.0000	6.0118			0
+ITEM	IMPACTS	Efficace	03 IMPACTS/Impacts 03 - Efficace.wav	F	none	0.4497	9.6004			0
+ITEM	IMPACTS	Blast	03 IMPACTS/Impacts 04 - Blast.wav	F	none	0.0000	2.4644			0
+ITEM	IMPACTS	Stomp Géant	03 IMPACTS/Impacts 05 - Stomp Geant.wav	F	none	0.0000	7.2707			0
+ITEM	IMPACTS	Bande-annonce	03 IMPACTS/Impacts 06 - Bande Annonce.wav	F	none	0.1166	5.0903			0
+ITEM	IMPACTS	Lointain	03 IMPACTS/Impacts 07 - Lointain.wav	F	none	0.3939	6.2263			0
+ITEM	IMPACTS	Smack	03 IMPACTS/Impacts 08 - Smack.wav	F	none	0.0000	1.7812			0
+ITEM	IMPACTS	Scratch Crash	03 IMPACTS/Impacts 09 - Scratch Crash.wav	F	none	0.0000	3.4420			0
+ITEM	IMPACTS	Crash Large	03 IMPACTS/Impacts 10 - Crash Large.wav	F	none	0.0115	10.8106			0
+ITEM	SUB DROPS	Bass Roll	04 SUB DROPS/Sub Drops 01 - Bass Roll.wav	F	none	0.0201	1.3961			0
+ITEM	SUB DROPS	Sub Drop	04 SUB DROPS/Sub Drops 02 - Sub Drop.wav	F	none	0.0000	1.9048			0
+ITEM	SUB DROPS	Drill Sub	04 SUB DROPS/Sub Drops 03 - Drill Sub.wav	F	none	0.0519	6.6895			0
+ITEM	SUB DROPS	Sub 150	04 SUB DROPS/Sub Drops 04 - Sub 150.wav	F	none	0.0356	6.2721			0
+ITEM	SUB DROPS	Sub Court	04 SUB DROPS/Sub Drops 05 - Sub Court.wav	F	none	0.0000	3.1502			0
+ITEM	SUB DROPS	Sub Sale	04 SUB DROPS/Sub Drops 06 - Sub Sale.wav	F	none	0.0018	4.7337			0
+ITEM	SUB DROPS	Bass Drop	04 SUB DROPS/Sub Drops 07 - Bass Drop.wav	F	none	0.0001	1.9875			0
+ITEM	SUB DROPS	Kick Drop	04 SUB DROPS/Sub Drops 08 - Kick Drop.wav	F	none	0.0000	7.8678			0
+ITEM	SUB DROPS	Sub Profond	04 SUB DROPS/Sub Drops 09 - Sub Profond.wav	F	none	0.0078	9.7340			0
+ITEM	SUB DROPS	Sub Impact	04 SUB DROPS/Sub Drops 10 - Sub Impact.wav	F	none	0.0907	8.7398			0
+ITEM	WHOOSH	Swish Long	05 WHOOSH/Whoosh 01 - Swish Long.wav	F	peak	1.7330	7.6226			0
+ITEM	WHOOSH	Fiou	05 WHOOSH/Whoosh 02 - Fiou.wav	F	peak	0.3227	0.3426			0
+ITEM	WHOOSH	Swish	05 WHOOSH/Whoosh 03 - Swish.wav	F	peak	0.1773	2.2608			0
+ITEM	WHOOSH	Transition	05 WHOOSH/Whoosh 04 - Transition.wav	F	peak	0.8579	2.9466			0
+ITEM	WHOOSH	Wan	05 WHOOSH/Whoosh 05 - Wan.wav	F	peak	0.5063	1.5793			0
+ITEM	WHOOSH	Passage	05 WHOOSH/Whoosh 06 - Passage.wav	F	peak	0.0873	1.2966			0
+ITEM	WHOOSH	Verre	05 WHOOSH/Whoosh 07 - Verre.wav	F	peak	2.2123	4.1739			0
+ITEM	WHOOSH	Air	05 WHOOSH/Whoosh 08 - Air.wav	F	peak	0.4736	1.4239			0
+ITEM	WHOOSH	Épée	05 WHOOSH/Whoosh 09 - Epee.wav	F	peak	0.2507	0.8082			0
+ITEM	WHOOSH	Voiture	05 WHOOSH/Whoosh 10 - Voiture.wav	F	peak	0.8658	2.4781			0
+ITEM	REVERSE	Swish Inverse	06 REVERSE/Reverse 01 - Swish Inverse.wav	E	pre	3.6777	3.7062			0
+ITEM	REVERSE	Turn Up	06 REVERSE/Reverse 02 - Turn Up.wav	E	pre	0.4831	4.3137			0
+ITEM	REVERSE	Approche	06 REVERSE/Reverse 03 - Approche.wav	E	pre	1.6077	1.6349			0
+ITEM	REVERSE	Chasse	06 REVERSE/Reverse 04 - Chasse.wav	E	pre	1.9538	1.9739			0
+ITEM	REVERSE	Chasseur	06 REVERSE/Reverse 05 - Chasseur.wav	E	pre	0.7222	4.9829			0
+ITEM	REVERSE	Frôle	06 REVERSE/Reverse 06 - Frole.wav	E	pre	1.1908	1.2155			0
+ITEM	REVERSE	Proximité	06 REVERSE/Reverse 07 - Proximite.wav	E	pre	1.7993	1.8361			0
+ITEM	REVERSE	Lame	06 REVERSE/Reverse 08 - Lame.wav	E	pre	1.3202	1.3306			0
+ITEM	REVERSE	Bruit Blanc Inverse	06 REVERSE/Reverse 09 - Bruit Blanc Inverse.wav	E	pre	2.2410	3.1450			0
+ITEM	REVERSE	Tonnerre Inverse	06 REVERSE/Reverse 10 - Tonnerre Inverse.wav	E	pre	0.4364	3.0000			0
+ITEM	SWELLS	Gonfle 145	07 SWELLS/Swells 01 - Gonfle 145.wav	E	pre	3.0605	5.8974			0
+ITEM	SWELLS	Drill Swell	07 SWELLS/Swells 02 - Drill Swell.wav	E	pre	5.3859	7.3824			0
+ITEM	SWELLS	Vague	07 SWELLS/Swells 03 - Vague.wav	E	pre	1.8238	3.4286			0
+ITEM	SWELLS	Profondeur	07 SWELLS/Swells 04 - Profondeur.wav	E	pre	2.5009	8.7610			0
+ITEM	SWELLS	Ondulation	07 SWELLS/Swells 05 - Ondulation.wav	E	pre	1.0865	2.7467			0
+ITEM	SWELLS	Eclat	07 SWELLS/Swells 06 - Eclat.wav	E	pre	1.7338	6.2310			0
+ITEM	SWELLS	Souffle Bas	07 SWELLS/Swells 07 - Souffle Bas.wav	E	pre	2.1348	3.0648			0
+ITEM	SWELLS	Brume	07 SWELLS/Swells 08 - Brume.wav	E	pre	1.7732	6.3147			0
+ITEM	SWELLS	Masse	07 SWELLS/Swells 09 - Masse.wav	E	pre	7.9834	11.2491			0
+ITEM	SWELLS	Halo	07 SWELLS/Swells 10 - Halo.wav	E	pre	3.1470	4.9916			0
+ITEM	STOPS	Hard Stop	08 STOPS/Stops 01 - Hard Stop.wav	F	none	0.0004	0.4423			0
+ITEM	STOPS	Scratch	08 STOPS/Stops 02 - Scratch.wav	F	none	0.0149	1.4061			0
+ITEM	STOPS	Bande	08 STOPS/Stops 03 - Bande.wav	F	none	0.0000	1.7732			0
+ITEM	STOPS	Coupure Courant	08 STOPS/Stops 04 - Coupure Courant.wav	F	none	0.0090	2.0000			0
+ITEM	STOPS	Platine	08 STOPS/Stops 05 - Platine.wav	F	none	0.0000	1.4800			0
+ITEM	STOPS	Aiguille	08 STOPS/Stops 06 - Aiguille.wav	F	none	0.0154	0.9564			0
+ITEM	STOPS	Turbine	08 STOPS/Stops 07 - Turbine.wav	F	none	0.0216	2.0000			0
+ITEM	STOPS	Gel Numérique	08 STOPS/Stops 08 - Gel Numerique.wav	F	none	0.0275	1.4775			0
+ITEM	STOPS	Freinage	08 STOPS/Stops 09 - Freinage.wav	F	none	0.0768	1.3461			0
+ITEM	STOPS	Moto	08 STOPS/Stops 10 - Moto.wav	F	none	0.0000	2.0000			0
+ITEM	GLITCH	Alarme	09 GLITCH/Glitch 01 - Alarme.wav	F	none	0.0000	2.6166			0
+ITEM	GLITCH	Sirene	09 GLITCH/Glitch 02 - Sirene.wav	F	none	0.0015	2.1798			0
+ITEM	GLITCH	Signes Vitaux	09 GLITCH/Glitch 03 - Signes Vitaux.wav	F	none	0.0000	12.8000			0
+ITEM	GLITCH	Claquement	09 GLITCH/Glitch 04 - Claquement.wav	F	none	0.0000	4.5624			0
+ITEM	GLITCH	Tir	09 GLITCH/Glitch 05 - Tir.wav	F	none	0.0008	2.6389			0
+ITEM	GLITCH	Tranche	09 GLITCH/Glitch 06 - Tranche.wav	F	none	0.3652	1.2137			0
+ITEM	GLITCH	Zap	09 GLITCH/Glitch 07 - Zap.wav	F	none	0.0000	0.2000			0
+ITEM	GLITCH	Freq Shift	09 GLITCH/Glitch 08 - Freq Shift.wav	F	none	0.0052	4.0000			0
+ITEM	GLITCH	Numérique	09 GLITCH/Glitch 09 - Numerique.wav	F	none	0.0249	1.9142			0
+ITEM	GLITCH	Radio	09 GLITCH/Glitch 10 - Radio.wav	F	none	0.0015	2.4751			0
+ITEM	TEXTURES	Stade	10 TEXTURES/Textures 01 - Stade.wav	A	loop	0.0005	9.5656			0
+ITEM	TEXTURES	Église	10 TEXTURES/Textures 02 - Eglise.wav	A	loop	0.0003	3.7412			0
+ITEM	TEXTURES	Cobra	10 TEXTURES/Textures 03 - Cobra.wav	A	loop	0.0000	5.9500			0
+ITEM	TEXTURES	Vinyle Chaud	10 TEXTURES/Textures 04 - Vinyle Chaud.wav	A	loop	0.0210	9.7894			0
+ITEM	TEXTURES	Carillon RnB	10 TEXTURES/Textures 05 - Carillon RnB.wav	A	loop	0.0007	7.5642			0
+ITEM	TEXTURES	Pluie sur Tôle	10 TEXTURES/Textures 06 - Pluie sur Tole.wav	A	loop	0.0379	8.0000			0
+ITEM	TEXTURES	Nuit Africaine	10 TEXTURES/Textures 07 - Nuit Africaine.wav	A	loop	0.0000	8.0000			0
+ITEM	TEXTURES	Vinyle	10 TEXTURES/Textures 08 - Vinyle.wav	A	loop	0.0772	7.9829			0
+ITEM	TEXTURES	Sous l'Eau	10 TEXTURES/Textures 09 - Sous l Eau.wav	A	loop	0.3075	7.7119			0
+ITEM	TEXTURES	Vent Canyon	10 TEXTURES/Textures 10 - Vent Canyon.wav	A	loop	0.0445	8.0000			0
+ITEM	VOIX	Ole	11 VOIX/Voix 01 - Ole.wav	F	none	0.0014	1.3349			0
+ITEM	VOIX	Oshey	11 VOIX/Voix 02 - Oshey.wav	F	none	0.0105	0.5216			0
+ITEM	VOIX	Emajaa	11 VOIX/Voix 03 - Emajaa.wav	F	none	0.0052	1.7143			0
+ITEM	VOIX	Amujei	11 VOIX/Voix 04 - Amujei.wav	F	none	0.0091	1.4329			0
+ITEM	VOIX	Haaay	11 VOIX/Voix 05 - Haaay.wav	F	none	0.0522	0.6968			0
+ITEM	VOIX	Fwego	11 VOIX/Voix 06 - Fwego.wav	F	none	0.0465	1.3243			0
+ITEM	VOIX	Uweh	11 VOIX/Voix 07 - Uweh.wav	F	none	0.0214	1.6194			0
+ITEM	VOIX	Shabalistica	11 VOIX/Voix 08 - Shabalistica.wav	F	none	0.0319	1.1357			0
+ITEM	VOIX	Whistle1	11 VOIX/Voix 09 - Whistle1.wav	F	none	0.0132	0.8167			0
+ITEM	VOIX	Ahhh Raise	11 VOIX/Voix 10 - Ahhh Raise.wav	F	none	0.0248	9.8213			0
+ITEM	TRANSFORMERS	Transformation	12 TRANSFORMERS/Transformers 01 - Transformation.wav	F	none	0.0491	2.7601			0
+ITEM	TRANSFORMERS	Robot Voiture	12 TRANSFORMERS/Transformers 02 - Robot Voiture.wav	F	none	0.1054	2.6862			0
+ITEM	TRANSFORMERS	Glitch Mécanique	12 TRANSFORMERS/Transformers 03 - Glitch Mecanique.wav	F	none	0.0264	2.4789			0
+ITEM	TRANSFORMERS	Impact Métal	12 TRANSFORMERS/Transformers 04 - Impact Metal.wav	F	none	0.0206	2.5965			0
+ITEM	TRANSFORMERS	Montée Transformation	12 TRANSFORMERS/Transformers 05 - Montee Transformation.wav	E	pre	1.7309	3.8543			0
+ITEM	TRANSFORMERS	Descente Robot	12 TRANSFORMERS/Transformers 06 - Descente Robot.wav	E	post	0.0000	3.4864			0
+ITEM	TRANSFORMERS	Extinction	12 TRANSFORMERS/Transformers 07 - Extinction.wav	F	none	0.0409	3.5494			0
+ITEM	TRANSFORMERS	Robot s'Éteint	12 TRANSFORMERS/Transformers 08 - Robot S Eteint.wav	F	none	0.0000	3.7000			0
+ITEM	TRANSFORMERS	Ralenti Transformation	12 TRANSFORMERS/Transformers 09 - Descente Ralenti 1 - Transformation.wav	E	post	0.0016	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Moteur	12 TRANSFORMERS/Transformers 10 - Descente Ralenti 2 - Moteur.wav	E	post	0.0013	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Glitch	12 TRANSFORMERS/Transformers 11 - Descente Ralenti 3 - Glitch.wav	E	post	0.0008	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Métal	12 TRANSFORMERS/Transformers 12 - Descente Ralenti 4 - Metal.wav	E	post	0.0020	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Repli Lourd	12 TRANSFORMERS/Transformers 13 - Descente Ralenti 5 - Repli Lourd.wav	E	post	0.0013	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Repli Rapide	12 TRANSFORMERS/Transformers 14 - Descente Ralenti 6 - Repli Rapide.wav	E	post	0.0054	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Cliquetis	12 TRANSFORMERS/Transformers 15 - Descente Ralenti 7 - Cliquetis.wav	E	post	0.0058	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Engrenages	12 TRANSFORMERS/Transformers 16 - Descente Ralenti 8 - Engrenages.wav	E	post	0.0015	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Double	12 TRANSFORMERS/Transformers 17 - Descente Ralenti 9 - Double.wav	E	post	0.0009	4.0000			0
+ITEM	TRANSFORMERS	Ralenti Géant	12 TRANSFORMERS/Transformers 18 - Descente Ralenti 10 - Geant.wav	E	post	0.0019	4.0000			0
+ITEM	ACCLAMATIONS	Claps 2 et 4 + Foule	13 ACCLAMATIONS/Acclamations 01 - Claps 2 et 4 + Foule.wav	R	pattern	0.0000	4.0000	1:1.0,3:1.0	beds/louange.wav	-4
+ITEM	ACCLAMATIONS	Claps 4 Temps + Foule	13 ACCLAMATIONS/Acclamations 02 - Claps 4 Temps + Foule.wav	R	pattern	0.0000	4.0000	0:0.8,1:1.0,2:0.8,3:1.0	beds/louange.wav	-4
+ITEM	ACCLAMATIONS	Claps Shuffle + Foule	13 ACCLAMATIONS/Acclamations 03 - Claps Gospel Shuffle + Foule.wav	R	pattern	0.0000	4.0000	1:1.0,1.6667:0.55,3:1.0,3.6667:0.55	beds/louange.wav	-4
+ITEM	ACCLAMATIONS	Claps Accélérés + Cris	13 ACCLAMATIONS/Acclamations 04 - Claps qui Accelerent + Explosion.wav	E	pre	8.0000	12.0000			0
+ITEM	ACCLAMATIONS	Explosion de Cris	13 ACCLAMATIONS/Acclamations 05 - Explosion de Cris.wav	F	none	0.0134	4.0000			0
+ITEM	ACCLAMATIONS	Ovation qui Retombe	13 ACCLAMATIONS/Acclamations 06 - Ovation qui Retombe.wav	F	none	0.0115	8.0000			0
+ITEM	ACCLAMATIONS	Stade + Claps	13 ACCLAMATIONS/Acclamations 07 - Stade + Claps.wav	R	pattern	0.0000	4.0000	0:1.0,1:1.0,2:1.0,3:1.0	beds/stade.wav	-1
+ITEM	ACCLAMATIONS	Sifflets + Acclamation	13 ACCLAMATIONS/Acclamations 08 - Sifflets + Acclamation.wav	F	none	0.0122	5.0000			0

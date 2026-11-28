@@ -1,0 +1,6 @@
+build*/
+JUCE/
+snap/
+dist/
+*.DS_Store
+tools/skin/skin_base.png

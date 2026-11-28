@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>DFX by Danova</title>
+    <welcome file="welcome.html" mime-type="text/html"/>
+    <license file="licence.txt" mime-type="text/plain"/>
+    <conclusion file="conclusion.html" mime-type="text/html"/>
+    <options customize="allow" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+    <domains enable_localSystem="true"/>
+    <choices-outline>
+        <line choice="au"/>
+        <line choice="vst3"/>
+        <line choice="app"/>
+        <line choice="banque"/>
+    </choices-outline>
+    <choice id="au" title="Audio Unit (Logic Pro, MainStage, GarageBand)" start_selected="true">
+        <pkg-ref id="com.danova.dfx.au"/>
+    </choice>
+    <choice id="vst3" title="VST3 (Ableton, Studio One, FL Studio, Cubase, Reaper...)" start_selected="true">
+        <pkg-ref id="com.danova.dfx.vst3"/>
+    </choice>
+    <choice id="app" title="Application DFX (sans logiciel / standalone)" start_selected="true">
+        <pkg-ref id="com.danova.dfx.app"/>
+    </choice>
+    <choice id="banque" title="Banque de sons DFX (136 FX)" start_selected="true" enabled="false">
+        <pkg-ref id="com.danova.dfx.banque"/>
+    </choice>
+    <pkg-ref id="com.danova.dfx.au" version="@VERSION@">au.pkg</pkg-ref>
+    <pkg-ref id="com.danova.dfx.vst3" version="@VERSION@">vst3.pkg</pkg-ref>
+    <pkg-ref id="com.danova.dfx.app" version="@VERSION@">app.pkg</pkg-ref>
+    <pkg-ref id="com.danova.dfx.banque" version="@VERSION@">banque.pkg</pkg-ref>
+</installer-gui-script>
