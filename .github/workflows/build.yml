@@ -57,7 +57,7 @@ jobs:
           test -f "/Library/Application Support/Danova/DFX/Banque/bank.txt"
           find "/Library/Application Support/Danova/DFX/Banque" -name "*.flac" | wc -l
           killall -9 AudioComponentRegistrar 2>/dev/null || true
-          auval -v aumu Dfxb Dnva | tail -4
+          auval -v aumu Dfxb Dnva > auval.log 2>&1; R=$?; tail -5 auval.log; exit $R
       - name: Check the interface on macOS (snapshot of the real editor)
         continue-on-error: true
         run: |
@@ -78,6 +78,8 @@ jobs:
           path: |
             dist/DFX-${{ env.VERSION }}-Mac.pkg
             dist/*.png
+            build/DFX_artefacts/Release/AU/DFX.component
+            build/DFX_artefacts/Release/VST3/DFX.vst3
 
   builds:
     name: Publier l'installateur (branche builds)

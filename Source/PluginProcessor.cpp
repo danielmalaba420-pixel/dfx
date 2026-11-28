@@ -22,7 +22,12 @@ juce::File defaultBankDir()
 {
     if (auto* env = std::getenv ("DFX_BANK")) return juce::File (juce::String (env));
    #if JUCE_MAC
-    return juce::File ("/Library/Application Support/Danova/DFX/Banque");
+    // installateur : pour tout le Mac ; installation directe : dans le dossier de l'utilisateur
+    const juce::File system ("/Library/Application Support/Danova/DFX/Banque");
+    const juce::File user = juce::File::getSpecialLocation (juce::File::userHomeDirectory)
+                                .getChildFile ("Library/Application Support/Danova/DFX/Banque");
+    if (! system.getChildFile ("bank.txt").existsAsFile() && user.getChildFile ("bank.txt").existsAsFile()) return user;
+    return system;
    #elif JUCE_WINDOWS
     return juce::File::getSpecialLocation (juce::File::commonApplicationDataDirectory).getChildFile ("Danova/DFX/Banque");
    #else
