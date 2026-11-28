@@ -1,0 +1,25 @@
+﻿DFX by Danova — Windows (64 bits)
+
+Merci pour votre achat !
+
+DFX est une banque de 136 FX prêts à l'emploi (13 catégories), calés sur le tempo
+de votre projet : le point d'impact tombe toujours sur le temps.
+
+Où trouver DFX :
+- FL Studio : Options > Manage plugins > Find plugins, puis DFX dans la liste des instruments.
+- Ableton Live, Studio One, Cubase, Reaper, Bitwig : relancez le logiciel, DFX apparaît dans les instruments VST3.
+- Sans logiciel : menu Démarrer > DFX.
+
+Utilisation : choisissez une catégorie et un FX, réglez la longueur (1, 2, 4 ou 8 mesures)
+et les 4 boutons, écoutez, puis faites glisser « GLISSER VERS LA PISTE » sur votre piste.
+Les FX exportés sont aussi rangés dans Musique > DFX Exports.
+
+Le plugin est installé dans : C:\Program Files\Common Files\VST3\DFX.vst3
+La banque de sons est dans : C:\ProgramData\Danova\DFX\Banque
+Pour désinstaller : Paramètres Windows > Applications > DFX by Danova > Désinstaller.
+
+---
+Thank you for your purchase! DFX is installed as a VST3 instrument
+(C:\Program Files\Common Files\VST3) and as a standalone app (Start menu).
+Pick a category and an FX, set the length and the 4 knobs, then drag
+"GLISSER VERS LA PISTE" onto your track.

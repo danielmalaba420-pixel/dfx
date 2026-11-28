@@ -84,9 +84,46 @@ jobs:
             dist/*.png
             dist/*.tar.gz
 
+  windows:
+    name: Windows installer (Setup.exe, 64-bit)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -B build -A x64
+      - name: Build
+        run: cmake --build build --config Release --target DFX_VST3 DFX_Standalone
+      - name: Install Inno Setup
+        run: choco install innosetup -y --no-progress
+      - name: Build the installer
+        shell: pwsh
+        run: |
+          $art = (Resolve-Path "build/DFX_artefacts/Release").Path
+          New-Item -ItemType Directory -Force dist | Out-Null
+          $out = (Resolve-Path "dist").Path
+          $bank = (Resolve-Path "Banque").Path
+          Push-Location packaging/windows
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DAppVersion=$env:VERSION" "/DArtDir=$art" "/DBankDir=$bank" "/DOutDir=$out" DFX.iss
+          if ($LASTEXITCODE -ne 0) { throw "ISCC failed" }
+          Pop-Location
+          Get-ChildItem dist
+      - name: Test the installer on this PC
+        shell: pwsh
+        run: |
+          Start-Process -Wait -FilePath "dist\DFX-$env:VERSION-Windows-Setup.exe" -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES","/NORESTART"
+          foreach ($f in @("C:\Program Files\Common Files\VST3\DFX.vst3\Contents\x86_64-win\DFX.vst3", "C:\Program Files\Danova\DFX\DFX.exe", "C:\ProgramData\Danova\DFX\Banque\bank.txt")) {
+            if (-not (Test-Path $f)) { throw "Missing after install: $f" } else { Write-Host "OK $f" }
+          }
+          (Get-ChildItem -Recurse "C:\ProgramData\Danova\DFX\Banque" -Filter *.flac).Count
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DFX-Windows
+          path: dist/DFX-${{ env.VERSION }}-Windows-Setup.exe
+
   builds:
     name: Publier l'installateur (branche builds)
-    needs: [ mac ]
+    needs: [ mac, windows ]
+    if: always() && (needs.mac.result == 'success' || needs.windows.result == 'success')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -97,9 +134,9 @@ jobs:
       - name: Push to builds branch
         run: |
           mkdir out
-          find dist -type f \( -name '*.pkg' -o -name '*.png' -o -name '*.tar.gz' \) -exec cp {} out/ \;
+          find dist -type f \( -name '*.pkg' -o -name '*.exe' -o -name '*.png' -o -name '*.tar.gz' \) -exec cp {} out/ \;
           cd out
-          for f in *.pkg; do
+          for f in *.pkg *.exe; do
             [ -f "$f" ] || continue
             if [ $(stat -c %s "$f") -gt 95000000 ]; then split -b 90m "$f" "$f.part-" && sha256sum "$f" > "$f.sha256" && rm "$f"; fi
           done

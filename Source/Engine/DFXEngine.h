@@ -14,6 +14,9 @@
 
 namespace dfx
 {
+constexpr double kPi = 3.14159265358979323846;
+constexpr double kPi_2 = kPi / 2.0;
+
 
 constexpr double kSampleRate = 48000.0;
 
@@ -167,7 +170,7 @@ struct Biquad
     double b0 = 1, b1 = 0, b2 = 0, a1 = 0, a2 = 0, z1[2] = { 0, 0 }, z2[2] = { 0, 0 };
     void shelf (double f0, double gainDb, bool high)
     {
-        const double A = std::pow (10.0, gainDb / 40.0), w = 2 * M_PI * f0 / kSampleRate;
+        const double A = std::pow (10.0, gainDb / 40.0), w = 2 * kPi * f0 / kSampleRate;
         const double c = std::cos (w), s = std::sin (w), al = s / 2 * std::sqrt (2.0), sq = 2 * std::sqrt (A) * al;
         double B0, B1, B2, A0, A1, A2;
         if (high)
@@ -184,7 +187,7 @@ struct Biquad
     }
     void highpass (double f0, double q = 0.707)
     {
-        const double w = 2 * M_PI * f0 / kSampleRate, c = std::cos (w), al = std::sin (w) / (2 * q), A0 = 1 + al;
+        const double w = 2 * kPi * f0 / kSampleRate, c = std::cos (w), al = std::sin (w) / (2 * q), A0 = 1 + al;
         b0 = (1 + c) / 2 / A0; b1 = -(1 + c) / A0; b2 = (1 + c) / 2 / A0; a1 = -2 * c / A0; a2 = (1 - al) / A0;
     }
     inline float run (float x, int ch)
@@ -353,7 +356,7 @@ inline Rendered render (const Item& itIn, const Stereo& src, const Assets& asset
                 const int o0 = out.size() - xf;
                 for (int i = 0; i < xf; ++i)
                 {
-                    const float a = (float) i / xf, gIn = std::sin (a * (float) M_PI_2), gOut = std::cos (a * (float) M_PI_2);
+                    const float a = (float) i / xf, gIn = std::sin (a * (float) kPi_2), gOut = std::cos (a * (float) kPi_2);
                     out.l[(size_t) (o0 + i)] = out.l[(size_t) (o0 + i)] * gOut + seg.l[(size_t) i] * gIn;
                     out.r[(size_t) (o0 + i)] = out.r[(size_t) (o0 + i)] * gOut + seg.r[(size_t) i] * gIn;
                 }
