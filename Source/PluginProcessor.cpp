@@ -24,9 +24,12 @@ juce::File defaultBankDir()
    #if JUCE_MAC
     // installateur : pour tout le Mac ; installation directe : dans le dossier de l'utilisateur
     const juce::File system ("/Library/Application Support/Danova/DFX/Banque");
-    const juce::File user = juce::File::getSpecialLocation (juce::File::userHomeDirectory)
-                                .getChildFile ("Library/Application Support/Danova/DFX/Banque");
-    if (! system.getChildFile ("bank.txt").existsAsFile() && user.getChildFile ("bank.txt").existsAsFile()) return user;
+    const auto home = juce::File::getSpecialLocation (juce::File::userHomeDirectory);
+    const juce::File candidates[] = { system,
+                                      home.getChildFile ("Library/Application Support/Danova/DFX/Banque"),
+                                      home.getChildFile ("Library/Audio/Danova/DFX/Banque") };
+    for (auto& c : candidates)
+        if (c.getChildFile ("bank.txt").existsAsFile()) return c;
     return system;
    #elif JUCE_WINDOWS
     return juce::File::getSpecialLocation (juce::File::commonApplicationDataDirectory).getChildFile ("Danova/DFX/Banque");
